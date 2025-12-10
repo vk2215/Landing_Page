@@ -1,0 +1,17 @@
+[
+  {
+    "name": "Alice Johnson",
+    "quote": "NovaLearn helped me learn coding from scratch. The courses are easy to follow and very practical.",
+    "avatar": "/assets/testimonial1.jpg"
+  },
+  {
+    "name": "Michael Lee",
+    "quote": "I upgraded my design skills and landed a better job thanks to NovaLearn’s expert instructors.",
+    "avatar": "/assets/testimonial2.jpg"
+  },
+  {
+    "name": "Sophia Patel",
+    "quote": "The platform is flexible and allows me to learn at my own pace. Highly recommended!",
+    "avatar": "/assets/testimonial3.jpg"
+  }
+]

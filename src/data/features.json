@@ -1,0 +1,17 @@
+[
+  {
+    "title": "Interactive Courses",
+    "desc": "Engage with hands-on projects and quizzes to retain skills better.",
+    "icon": "/assets/feature1.png"
+  },
+  {
+    "title": "Expert Instructors",
+    "desc": "Learn from industry professionals with real-world experience.",
+    "icon": "/assets/feature2.jpg"
+  },
+  {
+    "title": "Flexible Learning",
+    "desc": "Learn anytime, anywhere with self-paced online courses.",
+    "icon": "/assets/feature3.jpg"
+  }
+]
